@@ -6,10 +6,7 @@
  */
 export const coreModules: { title: string; slug: string }[] = [
   { title: 'User Management', slug: 'user-management' },
-  {
-    title: 'Employee Life Cycle (Career Advancement)',
-    slug: 'career-advancement',
-  },
+  { title: 'Employee Life Cycle', slug: 'employee-services' },
   { title: 'Student Life Cycle', slug: 'student-lifecycle' },
   { title: 'College Directory', slug: 'college' },
   { title: 'Budget and Finance', slug: 'financial-supply-chain-management' },

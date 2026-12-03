@@ -6021,8 +6021,7 @@ export const translations: Record<string, Record<string, string>> = {
     'Content Federation': 'सामग्री संघ',
     'Content Management and Federation': 'सामग्री प्रबंधन और संघ',
     'User Management': 'उपयोगकर्ता प्रबंधन',
-    'Employee Life Cycle (Career Advancement)':
-      'कर्मचारी जीवन चक्र (करियर उन्नति)',
+    'Employee Life Cycle': 'कर्मचारी जीवन चक्र',
     'Student Life Cycle': 'छात्र जीवन चक्र',
     'College Directory': 'महाविद्यालय निर्देशिका',
     'Budget and Finance': 'बजट और वित्त',
