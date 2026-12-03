@@ -1,6 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router-dom';
-
-// We will import admin/student routes later as we build them.
+import AdminRoutes from './admin';
+import StudentRoutes from './student';
 
 export default function ConvocationManagementRoutes() {
   return (
@@ -12,12 +12,20 @@ export default function ConvocationManagementRoutes() {
         }
       />
       <Route
-        path="admin/*"
+        path="admin"
         element={<Navigate to="/home/sub-menu/convocation-admin" replace />}
       />
+      <Route path="admin/*" element={<AdminRoutes />} />
       <Route
-        path="student/*"
+        path="student"
         element={<Navigate to="/home/sub-menu/convocation-student" replace />}
+      />
+      <Route path="student/*" element={<StudentRoutes />} />
+      <Route
+        path="*"
+        element={
+          <Navigate to="/home/sub-menu/convocation-management" replace />
+        }
       />
     </Routes>
   );

@@ -582,7 +582,7 @@ export const menuConfig: Menu.MenuItem[] = [
             slug: 'employee-management',
             description:
               'HR Admin and Employee self-service portal — onboarding, leaves, appraisals, research and more.',
-            path: '/employee-management',
+            path: '/home/sub-menu/employee-management',
             icon: 'manage_accounts',
             colorScheme: 'blue',
             navigationStyle: 'sidebar',
@@ -8722,9 +8722,9 @@ export const menuConfig: Menu.MenuItem[] = [
         ],
       },
       {
-        label: 'Affiliation Management System',
+        label: 'College Affiliation Management',
         slug: 'affiliation-management-system',
-        category: 'Affiliation Management System',
+        category: 'College Affiliation Management',
         icon: 'groups',
         colorScheme: 'purple',
         description: 'Manage college registration, approvals, and inspections.',
@@ -9685,7 +9685,7 @@ export const menuConfig: Menu.MenuItem[] = [
     description: 'Auxiliary Services modules',
     children: [
       {
-        label: 'Content Federation',
+        label: 'Content Management and Federation',
         slug: 'content-federation',
         category: 'Administrative',
         icon: 'layers',

@@ -21,7 +21,7 @@ export default function EmployeeManagement() {
     <Routes>
       <Route
         index
-        element={<Navigate to="/home/sub-menu/employee-services" replace />}
+        element={<Navigate to="/home/sub-menu/employee-management" replace />}
       />
       <Route path="admin-portal" element={<AdminPortalPage />} />
       <Route path="dashboard" element={<EMSPortalPage />} />

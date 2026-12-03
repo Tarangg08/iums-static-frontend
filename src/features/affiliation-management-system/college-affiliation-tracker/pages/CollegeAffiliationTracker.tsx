@@ -347,7 +347,7 @@ export default function CollegeAffiliationTracker() {
       description="Track where your college affiliation application is in the approval process."
       breadcrumbs={[
         { label: 'Home', to: '/' },
-        { label: 'Affiliation Management System' },
+        { label: 'College Affiliation Management' },
         { label: 'Application Progress Tracker' },
       ]}
     >

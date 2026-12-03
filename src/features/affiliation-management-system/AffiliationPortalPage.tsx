@@ -3,7 +3,7 @@ import { PortalSelector } from 'shared/new-components';
 export default function AffiliationPortalPage() {
   return (
     <PortalSelector
-      moduleTitle="Affiliation Management System"
+      moduleTitle="College Affiliation Management"
       moduleDescription="Manage college registration, approvals, and inspections."
       portals={[
         {

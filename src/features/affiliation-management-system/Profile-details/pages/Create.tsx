@@ -190,7 +190,7 @@ export default function Create() {
       description="Configure and save college affiliation form, infrastructure, and courses."
       breadcrumbs={[
         { label: 'Home', to: '/' },
-        { label: 'Affiliation Management System' },
+        { label: 'College Affiliation Management' },
         { label: 'College Affiliation Form' },
       ]}
       className="affiliation-page-no-scroll"

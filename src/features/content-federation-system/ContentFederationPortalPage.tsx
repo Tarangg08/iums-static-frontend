@@ -4,7 +4,7 @@ import { cfsUrls } from './urls';
 export default function ContentFederationPortalPage() {
   return (
     <PortalSelector
-      moduleTitle="Content Federation System"
+      moduleTitle="Content Management and Federation"
       moduleDescription="Manage all content, workflows, and review processes across the organization."
       portals={[
         {
