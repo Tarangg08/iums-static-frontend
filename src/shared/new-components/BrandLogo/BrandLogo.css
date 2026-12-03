@@ -1,0 +1,88 @@
+@reference "tailwindcss";
+
+.brand-logo {
+  @apply inline-flex items-center gap-2.5 shrink-0 select-none;
+}
+
+.brand-logo-clickable {
+  @apply cursor-pointer;
+}
+
+.brand-logo-symbol {
+  @apply w-10 h-10 object-contain shrink-0;
+}
+
+.brand-logo-text {
+  @apply flex flex-col justify-center min-w-0;
+}
+
+.brand-logo-title {
+  @apply text-[26px] leading-none font-extrabold tracking-[0.14em] text-(--color-primary);
+  font-family: 'Sora', 'Plus Jakarta Sans', sans-serif;
+}
+
+.brand-logo-subtitle {
+  @apply mt-1 text-[8.5px] leading-none font-bold uppercase tracking-[0.13em] text-blue-700 whitespace-nowrap;
+}
+
+/* ── Stacked (login card) ── */
+.brand-logo-stacked {
+  @apply flex-col gap-3 text-center;
+}
+
+.brand-logo-stacked .brand-logo-symbol {
+  @apply w-24 h-24;
+}
+
+.brand-logo-stacked .brand-logo-text {
+  @apply items-center;
+}
+
+.brand-logo-stacked .brand-logo-title {
+  @apply text-[44px] tracking-[0.2em] pl-[0.2em];
+}
+
+.brand-logo-stacked .brand-logo-subtitle {
+  @apply mt-2.5 flex items-center gap-2.5 text-[10.5px] tracking-[0.2em];
+}
+
+.brand-logo-stacked .brand-logo-subtitle::before,
+.brand-logo-stacked .brand-logo-subtitle::after {
+  content: '';
+  @apply block w-7 h-px bg-blue-700/60;
+}
+
+/* ── Small screens ── */
+@media (max-width: 768px) {
+  .brand-logo-horizontal .brand-logo-symbol {
+    @apply w-8 h-8;
+  }
+  .brand-logo-horizontal .brand-logo-title {
+    @apply text-[21px];
+  }
+  .brand-logo-horizontal .brand-logo-subtitle {
+    @apply text-[7px];
+  }
+  .brand-logo-stacked .brand-logo-symbol {
+    @apply w-20 h-20;
+  }
+  .brand-logo-stacked .brand-logo-title {
+    @apply text-[36px];
+  }
+}
+
+/* ── Dark theme and primary-coloured sidebar: light text, symbol unchanged ── */
+.dark .brand-logo-title,
+.sidebar-bg-primary .desktop-sidebar .brand-logo-title {
+  @apply text-white;
+}
+
+.dark .brand-logo-subtitle,
+.sidebar-bg-primary .desktop-sidebar .brand-logo-subtitle {
+  @apply text-blue-200;
+}
+
+.dark .brand-logo-stacked .brand-logo-subtitle::before,
+.dark .brand-logo-stacked .brand-logo-subtitle::after {
+  @apply bg-blue-200/60;
+}

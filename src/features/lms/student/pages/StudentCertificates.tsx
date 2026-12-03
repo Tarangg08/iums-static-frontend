@@ -196,7 +196,7 @@ export default function StudentCertificates() {
                 className="text-amber-800 font-bold uppercase tracking-widest text-lg"
                 style={{ fontFamily: 'Georgia, serif' }}
               >
-                Octagon University
+                Devi Ahilya Vishwavidyalaya
               </h2>
               <p className="text-gray-500 text-xxs tracking-wider mt-1 uppercase">
                 Learning Management Certification

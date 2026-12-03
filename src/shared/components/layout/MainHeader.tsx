@@ -1,6 +1,7 @@
 import { Avatar } from 'primereact/avatar';
 import { InputText } from 'primereact/inputtext';
 import { useLanguage } from 'shared/context/useLanguage';
+import BrandLogo from 'shared/new-components/BrandLogo/BrandLogo';
 import './MainHeader.css';
 
 export default function MainHeader() {
@@ -9,11 +10,7 @@ export default function MainHeader() {
     <div className="main-header">
       {/* Left Section */}
       <div className="main-header-left">
-        <img
-          src="/Octagon_Logo.png"
-          alt="Octagon Logo"
-          className="w-10 h-10 object-contain rounded-lg ws-logo-image"
-        />
+        <BrandLogo />
       </div>
 
       {/* Search */}

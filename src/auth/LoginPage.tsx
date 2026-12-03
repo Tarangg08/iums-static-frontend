@@ -20,6 +20,7 @@ import {
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useLanguage } from 'shared/context/useLanguage';
+import BrandLogo from 'shared/new-components/BrandLogo/BrandLogo';
 import './LoginPage.css';
 import { useAuth } from './useAuth';
 
@@ -260,7 +261,7 @@ export const LoginPage: React.FC = () => {
               </svg>
 
               <div className="orbit-center">
-                <img src="/images/Octagon.png" alt="Octagon logo" />
+                <img src="/images/Octagon.png" alt="DAVV logo" />
               </div>
 
               <div className="orbit-rotator">
@@ -439,7 +440,7 @@ export const LoginPage: React.FC = () => {
           <div className="login-form-container">
             <div className="login-form-wrapper">
               <div className="right-logo-section">
-                <img src="/images/Octagon_Login_Logo.png" alt="Octagon Logo" />
+                <BrandLogo variant="stacked" />
               </div>
 
               {isForgotPassword ? (
@@ -552,7 +553,7 @@ export const LoginPage: React.FC = () => {
                 <>
                   <h2 className="form-heading">Sign in</h2>
                   <p className="form-subtitle">
-                    Sign in to access your OCTAGON ERP account
+                    Sign in to access your DAVV ERP account
                   </p>
 
                   <form onSubmit={handleLogin}>

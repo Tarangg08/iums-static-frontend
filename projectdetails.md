@@ -11,8 +11,10 @@
 ## 1. What this project is
 
 A React/TypeScript **static/prototype frontend** for a University Management System (ERP),
-white-labeled in-app as **"Octagon ERP"** (the browser `<title>` in `index.html` is the
-generic "University ERP"). It renders full, reviewable UI screens meant to be wired to a real
+branded in-app for **DAVV** (Devi Ahilya Vishwavidyalaya) as **"DAVV ERP"** — the octagon symbol
+is kept, the wordmark is the text-based `BrandLogo` component, and the browser `<title>` is
+"DAVV ERP – Devi Ahilya Vishwavidyalaya". The `/octagon-cms` public marketing site keeps the
+Octagon vendor branding. It renders full, reviewable UI screens meant to be wired to a real
 backend later — but today **nothing talks to a real server**:
 
 - `ApiService` is a **mock** (see §15) — every call resolves against in-memory mock data with a
@@ -150,7 +152,7 @@ large hand-written `.dark …` PrimeReact-override block later in the file.
 `.dark` class on **`document.body`** (not `<html>`), toggled by the header and persisted to
 `localStorage['theme']`. Always add a `dark:` variant alongside any new light-mode color/bg/border.
 
-**Brand literals vs. the token system:** the product brand is Octagon ERP navy (`#002069`). A few
+**Brand literals vs. the token system:** the app-chrome brand colour is navy (`#002069`). A few
 non-token literals exist for specific surfaces — the ERP-section blue `#15398f` (`.bg-erp-section`),
 the success green pair `#057e29`/`#263b28`, octagon-selection blues. For app chrome use
 `--color-primary` via `bg-primary`/`text-primary`; don't invent new literals.
@@ -244,7 +246,7 @@ Two folders. Prefer **`new-components`** for page composition.
   `ThemeSettingsSidebar`), `Icon/`, `Tiles/`.
 
 - **`shared/new-components/index.ts`** (single barrel — **preferred**): `ActionOverlay`,
-  `Breadcrumb`, `BulkSelectTable`, `ConfirmDialog`, `FormActions`, `FormCard`, `FormGrid`,
+  `BrandLogo` (DAVV wordmark: octagon symbol + text; `horizontal`/`stacked`), `Breadcrumb`, `BulkSelectTable`, `ConfirmDialog`, `FormActions`, `FormCard`, `FormGrid`,
   `FormPage`, `FormPopup`, `GenericDataTablePage`, `GridPanel`, `InlineCreatePanel`,
   `PaymentDialog`, `PortalSelector`, `PreviewField`/`PreviewSection`/`PreviewSummary`,
   `ProgressBar`, `ReceiptDialog`, `Sidebar`, `SkeletonLoader`, `StatCard`, `StatusBadge`,

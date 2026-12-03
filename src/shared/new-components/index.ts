@@ -1,4 +1,5 @@
 import ActionOverlay from './ActionOverlay/ActionOverlay';
+import BrandLogo from './BrandLogo/BrandLogo';
 import Breadcrumb from './Breadcrumb';
 import BulkSelectTable from './BulkSelectTable/BulkSelectTable';
 import ConfirmDialog from './ConfirmDialog';
@@ -34,6 +35,7 @@ export type {
 export type { PortalOption } from './PortalSelector/PortalSelector';
 
 export {
+  BrandLogo,
   ActionOverlay,
   Breadcrumb,
   BulkSelectTable,
